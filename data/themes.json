@@ -1,0 +1,55 @@
+{
+  "categories": {
+    "FRUITS": [
+      "APPLE", "BANANA", "CHERRY", "DATE", "GRAPE", "LEMON", "LIME", "MANGO",
+      "ORANGE", "PEACH", "PEAR", "PLUM", "Kiwi", "Pineapple", "Strawberry"
+    ],
+    "VEGETABLES": [
+      "ASPARAGUS", "BEET", "BROCCOLI", "CARROT", "CELRY", "CORN", "GARLIC",
+      "LETTUCE", "ONION", "POTATO", "SPINACH", "TOMATO", "ZUCCHINI"
+    ],
+    "ANIMALS": [
+      "ANT", "BEAR", "BEE", "CAT", "DOG", "ELK", "FISH", "GOAT", "HORSE",
+      "IGUANA", "JAGUAR", "LION", "MOUSE", "OWL", "RABBIT", "SNAKE", "TIGER",
+      "WOLF", "ZEBRA"
+    ],
+    "COUNTRIES": [
+      "ARGENTINA", "AUSTRALIA", "BRAZIL", "CANADA", "CHINA", "EGYPT", "FRANCE",
+      "GERMANY", "INDIA", "ITALY", "JAPAN", "MEXICO", "PERU", "RUSSIA", "SPAIN",
+      "THAILAND", "TURKEY", "UKRAINE", "UNITED STATES", "VIETNAM"
+    ],
+    "CITIES": [
+      "AMSTERDAM", "BARCELONA", "BERLIN", "CHICAGO", "DALLAS", "DENVER",
+      "HOUSTON", "LAS VEGAS", "LIVERPOOL", "LONDON", "LOS ANGELES", "MIAMI",
+      "MILAN", "MUMBAI", "NEW YORK", "PARIS", "ROME", "SAN FRANCISCO", "SEOUL",
+      "SYDNEY", "TOKYO", "TORONTO"
+    ],
+    "COLORS": [
+      "AZURE", "BEIGE", "BLACK", "BLUE", "BROWN", "CRIMSON", "CYAN", "EMERALD",
+      "GOLD", "GRAY", "GREEN", "INDIGO", "IVORY", "JADE", "LAVENDER", "LEMON",
+      "MAGENTA", "MAROON", "NAVY", "OLIVE", "ORANGE", "PEACH", "PINK", "PLUM",
+      "PURPLE", "RED", "ROSE", "SILVER", "TEAL", "TURQUOISE", "VIOLET", "WHITE",
+      "YELLOW"
+    ],
+    "SPORTS": [
+      "ARCHERY", "BASEBALL", "BASKETBALL", "BOXING", "CRICKET", "CYCLING",
+      "FENCING", "FOOTBALL", "GOLF", "HOCKEY", "JUDO", "RUGBY", "RUNNING",
+      "SKATING", "SKING", "SOCCER", "TENNIS", "VOLLEYBALL", "WRESTLING"
+    ],
+    "FURNITURE": [
+      "ARMCHAIR", "BOOKSHELF", "CABINET", "CHAIR", "CHEST", "COUCH", "DESK",
+      "DRESSER", "BED", "LAMP", "LOUNGER", "OCCASION", "SHELF", "SOFA", "TABLE"
+    ],
+    "CLOTHING": [
+      "BOOTS", "CAP", "COAT", "DRESS", "GLASSES", "GLOVES", "HAT", "HOODIE",
+      "JEANS", "JACKET", "JAMPSUITE", "NECKLACE", "OVERALLS", "PANTS", "POLO",
+      "SANDALS", "SCARF", "SHIRT", "SHOES", "SHORTS", "SKEWER", "SOCKS",
+      "STOCKING", "SUIT", "SUNGLASSES", "SWEATER", "TIE", "TSHIRT", "VEST"
+    ],
+    "ELECTRONICS": [
+      "AMPLIFIER", "CAMERA", "CD PLAYER", "CHARGER", "COMPUTER", "CONTROLLER",
+      "CRYPTOCURRENCY", "HEADPHONES", "LAPTOP", "MONITOR", "MUSIC", "PHONE",
+      "RADIO", "ROUTER", "SCREEN", "TELEVISION", "TABLET", "USB", "VIDEO"
+    ]
+  }
+}
